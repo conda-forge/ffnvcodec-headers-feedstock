@@ -1,4 +1,4 @@
-{% set version = "13.1.15.0" %}
+{% set version = "13.0.19.1" %}
 
 package:
   name: ffnvcodec-headers
@@ -6,10 +6,10 @@ package:
 
 source:
   url: https://github.com/FFmpeg/nv-codec-headers/releases/download/n{{ version }}/nv-codec-headers-{{ version }}.tar.gz
-  sha256: 52532ceade3d5c1af62624986f13cf01b63c910576b08c0c278756c5e4b41ad0
+  sha256: eab9d02d461035a4baded23d4f2e2834e5b17934820b79cea45baaf0c85383eb
 
 build:
-  number: 1
+  number: 0
   skip: true  # [osx]
   script: make PREFIX=${PREFIX} install  # [unix]
   script: make PREFIX=%LIBRARY_PREFIX% install  # [win]
